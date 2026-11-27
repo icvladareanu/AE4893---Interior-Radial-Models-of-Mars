@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+burnman==2.1.0
