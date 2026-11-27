@@ -18,10 +18,8 @@ The models increase in physical complexity from a three-layer homogeneous densit
 
 ## Installation
 
-First, clone the repository (replace `YOUR-USERNAME` with your GitHub username):
-
 ```bash
-git clone https://github.com/YOUR-USERNAME/AE4893---Interior-Radial-Models-of-Mars.git
+git clone https://github.com/icvladareanu/AE4893---Interior-Radial-Models-of-Mars.git
 cd AE4893---Interior-Radial-Models-of-Mars
 ```
 
@@ -62,7 +60,7 @@ Create a virtual environment and install the required dependencies using one of 
 1. Open PowerShell, navigate to your projects directory, and clone the repository:
    ```powershell
    cd "C:\path\to\your\projects"
-   git clone https://github.com/YOUR-USERNAME/AE4893---Interior-Radial-Models-of-Mars.git
+   git clone https://github.com/icvladareanu/AE4893---Interior-Radial-Models-of-Mars.git
    cd AE4893---Interior-Radial-Models-of-Mars
    ```
 2. Create and activate a virtual environment:
@@ -82,7 +80,7 @@ Create a virtual environment and install the required dependencies using one of 
 1. Open Command Prompt, navigate to your projects directory, and clone the repository:
    ```cmd
    cd C:\path\to\your\projects
-   git clone https://github.com/YOUR-USERNAME/AE4893---Interior-Radial-Models-of-Mars.git
+   git clone https://github.com/icvladareanu/AE4893---Interior-Radial-Models-of-Mars.git
    cd AE4893---Interior-Radial-Models-of-Mars
    ```
 2. Create and activate a virtual environment:
@@ -101,7 +99,7 @@ Create a virtual environment and install the required dependencies using one of 
 1. Open a terminal, navigate to your projects directory, and clone the repository:
    ```bash
    cd /path/to/your/projects
-   git clone https://github.com/YOUR-USERNAME/AE4893---Interior-Radial-Models-of-Mars.git
+   git clone https://github.com/icvladareanu/AE4893---Interior-Radial-Models-of-Mars.git
    cd AE4893---Interior-Radial-Models-of-Mars
    ```
 2. Create and activate a virtual environment using Python 3.12:
